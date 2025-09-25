@@ -1,0 +1,179 @@
+[2025-08-11 15:57:19.527] Inicio del envío
+País: El Salvador
+Endpoint: http://172.20.190.95:8080/CAI3G1.2/services/CAI3G1.2/async
+Usuario: EmaCmdSV
+Use Case: Change_Speed
+Delay: 1000 ms
+Threads: 1
+
+[2025-08-11 15:57:19.529] [0] XML generado:
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/">
+    <soapenv:Header>
+        <soapenv:Security>
+            <soapenv:UsernameToken>
+                <soapenv:Username>EmaCmdSV</soapenv:Username>
+                <soapenv:Password>EmaCmdSV@1</soapenv:Password>
+            </soapenv:UsernameToken>
+        </soapenv:Security>
+        <cai3:Context>840112f5c2ff</cai3:Context>
+    </soapenv:Header>
+    <soapenv:Body>
+        <cai3:Set>
+            <cai3:MOType>HFCInternet@http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/</cai3:MOType>
+            <cai3:MOId>
+                <amx:OrderId>840112f5c2ff</amx:OrderId>
+                <amx:Country>El Salvador</amx:Country>
+            </cai3:MOId>
+            <cai3:MOAttributes>
+                <amx:SetHFCInternet OrderId="840112f5c2ff" Country="El Salvador">
+                    <amx:UCode>Change_Speed</amx:UCode>
+                    <amx:serviceID>1440224001</amx:serviceID>
+                    <amx:customerID>98079241</amx:customerID>
+                    <amx:serviceName>150M</amx:serviceName>
+                </amx:SetHFCInternet>
+            </cai3:MOAttributes>
+        </cai3:Set>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+[2025-08-11 15:57:19.904] [0] Envío exitoso - Duración: 0.37s
+
+----------------------------------------
+
+[2025-08-11 15:57:20.908] [1] XML generado:
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/">
+    <soapenv:Header>
+        <soapenv:Security>
+            <soapenv:UsernameToken>
+                <soapenv:Username>EmaCmdSV</soapenv:Username>
+                <soapenv:Password>EmaCmdSV@1</soapenv:Password>
+            </soapenv:UsernameToken>
+        </soapenv:Security>
+        <cai3:Context>840112f5c2ff</cai3:Context>
+    </soapenv:Header>
+    <soapenv:Body>
+        <cai3:Set>
+            <cai3:MOType>HFCInternet@http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/</cai3:MOType>
+            <cai3:MOId>
+                <amx:OrderId>840112f5c2ff</amx:OrderId>
+                <amx:Country>El Salvador</amx:Country>
+            </cai3:MOId>
+            <cai3:MOAttributes>
+                <amx:SetHFCInternet OrderId="840112f5c2ff" Country="El Salvador">
+                    <amx:UCode>Change_Speed</amx:UCode>
+                    <amx:serviceID>1440224001</amx:serviceID>
+                    <amx:customerID>98079241</amx:customerID>
+                    <amx:serviceName>150M</amx:serviceName>
+                </amx:SetHFCInternet>
+            </cai3:MOAttributes>
+        </cai3:Set>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+[2025-08-11 15:57:21.010] [1] Envío exitoso - Duración: 0.1s
+
+----------------------------------------
+
+[2025-08-11 15:58:07.275] [2] XML generado:
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/">
+    <soapenv:Header>
+        <soapenv:Security>
+            <soapenv:UsernameToken>
+                <soapenv:Username>EmaCmdSV</soapenv:Username>
+                <soapenv:Password>EmaCmdSV@1</soapenv:Password>
+            </soapenv:UsernameToken>
+        </soapenv:Security>
+        <cai3:Context>840112f5c2ff</cai3:Context>
+    </soapenv:Header>
+    <soapenv:Body>
+        <cai3:Set>
+            <cai3:MOType>HFCInternet@http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/</cai3:MOType>
+            <cai3:MOId>
+                <amx:OrderId>840112f5c2ff</amx:OrderId>
+                <amx:Country>El Salvador</amx:Country>
+            </cai3:MOId>
+            <cai3:MOAttributes>
+                <amx:SetHFCInternet OrderId="840112f5c2ff" Country="El Salvador">
+                    <amx:UCode>Change_Speed</amx:UCode>
+                    <amx:serviceID>1440224001</amx:serviceID>
+                    <amx:customerID>98079241</amx:customerID>
+                    <amx:serviceName>150M</amx:serviceName>
+                </amx:SetHFCInternet>
+            </cai3:MOAttributes>
+        </cai3:Set>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+[2025-08-11 15:58:07.324] [2] Envío exitoso - Duración: 0.05s
+
+----------------------------------------
+
+[2025-08-11 15:58:08.324] [3] XML generado:
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/">
+    <soapenv:Header>
+        <soapenv:Security>
+            <soapenv:UsernameToken>
+                <soapenv:Username>EmaCmdSV</soapenv:Username>
+                <soapenv:Password>EmaCmdSV@1</soapenv:Password>
+            </soapenv:UsernameToken>
+        </soapenv:Security>
+        <cai3:Context>840112f5c2ff</cai3:Context>
+    </soapenv:Header>
+    <soapenv:Body>
+        <cai3:Set>
+            <cai3:MOType>HFCInternet@http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/</cai3:MOType>
+            <cai3:MOId>
+                <amx:OrderId>840112f5c2ff</amx:OrderId>
+                <amx:Country>El Salvador</amx:Country>
+            </cai3:MOId>
+            <cai3:MOAttributes>
+                <amx:SetHFCInternet OrderId="840112f5c2ff" Country="El Salvador">
+                    <amx:UCode>Change_Speed</amx:UCode>
+                    <amx:serviceID>1440224001</amx:serviceID>
+                    <amx:customerID>98079241</amx:customerID>
+                    <amx:serviceName>150M</amx:serviceName>
+                </amx:SetHFCInternet>
+            </cai3:MOAttributes>
+        </cai3:Set>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+[2025-08-11 15:58:08.383] [3] Envío exitoso - Duración: 0.06s
+
+----------------------------------------
+
+[2025-08-11 15:58:14.389] [4] XML generado:
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cai3="http://schemas.ericsson.com/cai3g1.2/" xmlns:amx="http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/">
+    <soapenv:Header>
+        <soapenv:Security>
+            <soapenv:UsernameToken>
+                <soapenv:Username>EmaCmdSV</soapenv:Username>
+                <soapenv:Password>EmaCmdSV@1</soapenv:Password>
+            </soapenv:UsernameToken>
+        </soapenv:Security>
+        <cai3:Context>840112f5c2ff</cai3:Context>
+    </soapenv:Header>
+    <soapenv:Body>
+        <cai3:Set>
+            <cai3:MOType>HFCInternet@http://schemas.ericsson.com/ma/CA/AMXCAHFCInternet/</cai3:MOType>
+            <cai3:MOId>
+                <amx:OrderId>840112f5c2ff</amx:OrderId>
+                <amx:Country>El Salvador</amx:Country>
+            </cai3:MOId>
+            <cai3:MOAttributes>
+                <amx:SetHFCInternet OrderId="840112f5c2ff" Country="El Salvador">
+                    <amx:UCode>Change_Speed</amx:UCode>
+                    <amx:serviceID>1440224001</amx:serviceID>
+                    <amx:customerID>98079241</amx:customerID>
+                    <amx:serviceName>150M</amx:serviceName>
+                </amx:SetHFCInternet>
+            </cai3:MOAttributes>
+        </cai3:Set>
+    </soapenv:Body>
+</soapenv:Envelope>
+
